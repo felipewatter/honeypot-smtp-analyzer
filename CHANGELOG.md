@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.2.2] - 2026-12-03
+
+- Add safe contribution guidelines and synchronize release metadata with the validated main.
+
 ## 0.2.0 — 2026-10-31
 
 - Corrigido o hook SMTP com handle_DATA compatível com aiosmtpd.
